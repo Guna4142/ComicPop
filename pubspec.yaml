@@ -1,0 +1,25 @@
+name: comicpop
+description: Turn a photo into a comic puzzle and send it to a friend.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.38.1"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.4
+  file_picker: ^13.3.0
+  share_plus: ^13.3.1
+  path_provider: ^2.1.5
+  image: ^4.5.0
+  cryptography: ^2.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
